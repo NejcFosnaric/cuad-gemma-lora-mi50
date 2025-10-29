@@ -1,0 +1,27 @@
+# Python dependencies for Gemma 3 12B finetuning on AMD MI50
+# Install with: pip install -r requirements.txt
+# OR use: ./amd_install.sh (recommended)
+
+# PyTorch with ROCm (install separately based on ROCm version)
+# For ROCm 6.0:
+# torch>=2.1.0 (install with: pip install torch --index-url https://download.pytorch.org/whl/rocm6.0)
+
+# Core libraries
+transformers>=4.40.0
+datasets>=2.14.0
+accelerate>=0.26.0
+peft>=0.8.0
+trl>=0.7.0
+
+# Utilities
+sentencepiece
+protobuf
+scipy
+einops
+
+# Monitoring and logging
+tensorboard
+wandb
+
+# Optional (may not work on ROCm)
+# bitsandbytes
